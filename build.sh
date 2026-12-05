@@ -1,5 +1,5 @@
 set -e
-export GRANIAN_VERSION="v2.8.9"
+export GRANIAN_VERSION="v2.8.10"
 if ! [ -d "$HOME/.local/bin" ]; then
 	mkdir -p "$HOME/.local/bin"
 fi
