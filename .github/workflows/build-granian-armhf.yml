@@ -29,7 +29,7 @@ jobs:
         run: |
           git clone --filter=blob:none https://github.com/emmett-framework/granian
           cd granian
-          git checkout v2.8.9
+          git checkout v2.8.10
           cd ..
       - name: Setup python
         uses: actions/setup-python@v7
